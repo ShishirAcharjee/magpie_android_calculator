@@ -1,0 +1,16 @@
+@font-face{font-family:Saira;font-weight:500;src:url(fonts/saira-semi-condensed-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Saira;font-weight:600;src:url(fonts/saira-semi-condensed-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Saira;font-weight:700;src:url(fonts/saira-semi-condensed-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Krona;font-weight:400;src:url(fonts/krona-one-latin-400-normal.woff2) format("woff2")}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:#08090b;overflow:hidden;overscroll-behavior:none;touch-action:none;user-select:none;-webkit-user-select:none}
+body{display:flex;align-items:center;justify-content:center}
+#calc{position:relative;flex:none}
+#calc svg{display:block;width:100%;height:100%}
+#lcd{position:absolute;pointer-events:none}
+.key{cursor:pointer}
+.key .cap{transition:transform .07s ease-out,filter .07s ease-out}
+.key.down .cap{transform:translateY(1.1px) scale(.985);filter:brightness(.8);transition:none}
+.key .cap{transform-box:fill-box;transform-origin:center}
+.key:focus-visible{outline:none}
+.key:focus-visible .cap{filter:brightness(1.35)}

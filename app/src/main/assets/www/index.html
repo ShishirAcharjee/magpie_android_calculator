@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Magpie</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="calc" aria-label="Magpie scientific calculator"></main>
+<script src="fonts.js"></script>
+<script src="engine.js"></script>
+<script src="lcd.js"></script>
+<script src="data.js"></script>
+<script src="qr.js"></script>
+<script src="format.js"></script>
+<script src="app.js"></script>
+<script src="modes.js"></script>
+<script src="face.js"></script>
+<script>
+// Engines older than Chrome 80 cannot parse the scripts above, so say why the page is empty.
+if (!document.getElementById('calc').firstChild) document.getElementById('calc').innerHTML = '<p style="color:#fff;font:18px sans-serif;padding:24px">Magpie needs a newer Android System WebView. Please update it in the Play Store, then open Magpie again.</p>';
+</script>
+</body>
+</html>
